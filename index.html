@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Body RX EVO — From Workbook to Platform</title>
+<meta name="description" content="A phased plan to turn REBUILD Foundations into a business that scales beyond your hours.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+ --bg:#12100E; --panel:#1B1815; --panel2:#221E1A;
+ --amber:#E8A33D; --amberL:#F5C878; --teal:#4FBFB5; --cream:#F2EDE4;
+ --dim:rgba(242,237,228,.66); --line:rgba(232,163,61,.26);
+ --r:#E8563D; --e:#E8A33D; --b:#E8D23D; --u:#5FC46B; --i:#4FBFB5; --l:#4F8FDF; --d:#9B6FD4;
+}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--cream);font-family:'Inter',sans-serif;line-height:1.6;
+ -webkit-font-smoothing:antialiased;overflow-x:hidden;}
+.wrap{max-width:960px;margin:0 auto;padding:0 28px;}
+section{padding:60px 0;border-bottom:1px solid rgba(232,163,61,.12);}
+section:last-of-type{border-bottom:none;}
+
+/* HERO */
+.hero{position:relative;padding:80px 0 66px;overflow:hidden;
+ background:linear-gradient(165deg,#241E17 0%,#181410 58%,#12100E 100%);}
+.hero:before{content:"";position:absolute;top:-220px;right:-120px;width:760px;height:520px;border-radius:50%;
+ background:radial-gradient(50% 50% at 50% 50%,rgba(232,163,61,.20) 0%,rgba(232,163,61,.05) 50%,transparent 74%);}
+.hero .wrap{position:relative;}
+.brandrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+.blogo{font-family:'Oswald',sans-serif;font-weight:700;font-size:26px;letter-spacing:.01em;}
+.blogo span{color:var(--amber);}
+.bdiv{width:1px;height:22px;background:var(--line);}
+.bsub{font-family:'Oswald',sans-serif;font-weight:500;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--dim);}
+h1{font-family:'Oswald',sans-serif;font-weight:700;font-size:clamp(38px,7vw,68px);line-height:1.02;
+ text-transform:uppercase;margin-top:26px;letter-spacing:.005em;}
+h1 .g{color:var(--amber);}
+.lede{font-size:clamp(17px,2.2vw,20px);color:var(--dim);margin-top:20px;font-weight:300;max-width:640px;}
+.prep{margin-top:30px;padding-top:20px;border-top:1px solid var(--line);
+ font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:rgba(242,237,228,.5);}
+.prep b{color:var(--amberL);font-weight:500;}
+
+h2{font-family:'Oswald',sans-serif;font-weight:600;font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+ color:var(--amber);display:flex;align-items:center;gap:14px;margin-bottom:22px;}
+h2:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent);}
+h3{font-family:'Oswald',sans-serif;font-weight:600;font-size:clamp(24px,3.4vw,32px);
+ text-transform:uppercase;color:#fff;line-height:1.15;}
+
+/* QUOTE */
+.quote{background:linear-gradient(120deg,rgba(232,163,61,.09),rgba(232,163,61,.02));
+ border-left:3px solid var(--amber);border-radius:0 12px 12px 0;padding:26px 30px;}
+.quote p{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;
+ font-size:clamp(18px,2.4vw,22px);line-height:1.5;}
+.quote b{color:var(--amberL);font-style:normal;font-weight:600;}
+
+/* REBUILD */
+.rb{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin-top:26px;}
+.rbi{text-align:center;padding:16px 8px 18px;border-radius:10px;background:var(--panel);
+ border:1px solid rgba(255,255,255,.05);border-top:3px solid var(--c);}
+.rbi .L{font-family:'Oswald',sans-serif;font-weight:700;font-size:30px;color:var(--c);line-height:1;}
+.rbi .w{font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+ color:var(--dim);margin-top:7px;}
+
+/* JOURNEY */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:8px;}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px 22px 24px;}
+.step .n{font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+ color:var(--amber);font-weight:600;}
+.step .t{font-family:'Oswald',sans-serif;font-weight:600;font-size:19px;text-transform:uppercase;
+ margin-top:8px;line-height:1.2;}
+.step .d{font-size:15px;color:var(--dim);margin-top:10px;font-weight:300;}
+.step .p{font-family:'Oswald',sans-serif;font-size:16px;color:var(--teal);font-weight:600;margin-top:14px;}
+
+/* PHASES */
+.phase{background:var(--panel);border:1px solid var(--line);border-radius:14px;
+ padding:30px;margin-bottom:18px;}
+.phase.hi{border-color:rgba(232,163,61,.5);box-shadow:0 0 0 1px rgba(232,163,61,.14);}
+.phhead{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap;}
+.phlab{font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--amberL);}
+.phterm{font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;
+ color:var(--teal);font-weight:600;border:1px solid rgba(79,191,181,.4);border-radius:20px;padding:6px 14px;white-space:nowrap;}
+.phase ul{list-style:none;margin-top:20px;}
+.phase li{font-size:16px;line-height:1.5;color:rgba(242,237,228,.88);padding-left:20px;
+ position:relative;margin-bottom:11px;font-weight:300;}
+.phase li:before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--amber);}
+.phase li b{color:var(--cream);font-weight:600;}
+
+/* WHY / NEXT */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:38px;}
+ul.clean{list-style:none;}
+ul.clean li{font-size:16px;line-height:1.5;color:rgba(242,237,228,.86);padding-left:20px;
+ position:relative;margin-bottom:14px;font-weight:300;}
+ul.clean li:before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--teal);}
+ul.clean li b{color:var(--cream);font-weight:600;}
+.note{background:rgba(79,191,181,.08);border:1px solid rgba(79,191,181,.3);border-radius:10px;
+ padding:18px 20px;font-size:15px;color:rgba(242,237,228,.82);font-weight:300;margin-top:20px;}
+.note b{color:var(--teal);font-weight:600;}
+
+/* CLOSE */
+.close{text-align:center;padding:70px 0 80px;}
+.close p{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;
+ font-size:clamp(20px,3vw,28px);line-height:1.45;}
+.close b{color:var(--amber);font-style:normal;font-weight:600;}
+footer{background:#0C0A09;border-top:1px solid var(--line);padding:26px 0;}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+ font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:rgba(242,237,228,.45);}
+footer b{color:var(--amber);font-weight:500;}
+</style></head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="brandrow">
+      <div class="blogo">BODY<span>RX</span> EVO</div>
+      <div class="bdiv"></div>
+      <div class="bsub">Project Overview</div>
+    </div>
+    <h1>From Workbook<br>to <span class="g">Platform</span></h1>
+    <p class="lede">You've built a complete, trademarked restoration system. Here's how it becomes a business that works while you sleep — and positions you as the authority you already are.</p>
+    <div class="prep">Prepared for <b>Dr. Ricardo C., DACM, L.Ac, CMES</b> &nbsp;·&nbsp; From our conversation, <b>August 10, 2026</b></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>What You've Already Built</h2>
+    <div class="quote">
+      <p>This is the part most people never finish. <b>REBUILD™</b> is complete — twelve designed modules, real scoring, and a philosophy that holds it all together. You've refined it across <b>75–100 clients.</b> The work ahead isn't invention. It's <b>translation</b> — moving what's on the page into a system that scales beyond your hours.</p>
+    </div>
+    <div class="rb">
+      <div class="rbi" style="--c:var(--r)"><div class="L">R</div><div class="w">Restore</div></div>
+      <div class="rbi" style="--c:var(--e)"><div class="L">E</div><div class="w">Environment</div></div>
+      <div class="rbi" style="--c:var(--b)"><div class="L">B</div><div class="w">Breathe</div></div>
+      <div class="rbi" style="--c:var(--u)"><div class="L">U</div><div class="w">Unite</div></div>
+      <div class="rbi" style="--c:var(--i)"><div class="L">I</div><div class="w">Intention</div></div>
+      <div class="rbi" style="--c:var(--l)"><div class="L">L</div><div class="w">Lift</div></div>
+      <div class="rbi" style="--c:var(--d)"><div class="L">D</div><div class="w">Develop</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The Client Journey We're Building</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="n">Step 01 · Free</div>
+        <div class="t">Rebuild Map™</div>
+        <div class="d">A short 10–15 question snapshot. Captures name, email, and phone.</div>
+        <div class="p">Lead magnet</div>
+      </div>
+      <div class="step">
+        <div class="n">Step 02 · Paid</div>
+        <div class="t">Full Assessment</div>
+        <div class="d">Completed online and scored automatically — reveals the missing link.</div>
+        <div class="p">$40</div>
+      </div>
+      <div class="step">
+        <div class="n">Step 03 · Convert</div>
+        <div class="t">Consult + Treatment</div>
+        <div class="d">Books straight into your calendar — in person or telehealth.</div>
+        <div class="p">$200 bundle</div>
+      </div>
+      <div class="step">
+        <div class="n">Step 04 · Recur</div>
+        <div class="t">Membership</div>
+        <div class="d">Protocol library, progress tracking, and 7-day challenges.</div>
+        <div class="p">Monthly</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The Build — Three Phases</h2>
+
+    <div class="phase hi">
+      <div class="phhead">
+        <div><div class="phlab">Phase 0 · approx. 30 days</div><h3>The Authority</h3></div>
+        <div class="phterm">Standard engagement</div>
+      </div>
+      <ul>
+        <li>Brand identity and positioning for <b>Body RX EVO</b></li>
+        <li>A professional brand image collection</li>
+        <li>Website and content engine</li>
+        <li>Sell the <b>workbook</b> — print and digital, generating revenue right away</li>
+      </ul>
+    </div>
+
+    <div class="phase">
+      <div class="phhead">
+        <div><div class="phlab">Phase 1 · 60–90 days</div><h3>The Platform</h3></div>
+        <div class="phterm">Reduced upfront + rev share</div>
+      </div>
+      <ul>
+        <li>The REBUILD™ assessment goes digital and auto-scores</li>
+        <li>Free map → paid assessment → booking, all connected</li>
+        <li>Protocol library wired to assessment results</li>
+        <li>Automated follow-up and nurture</li>
+      </ul>
+    </div>
+
+    <div class="phase">
+      <div class="phhead">
+        <div><div class="phlab">Phase 2 · the prize</div><h3>The Network</h3></div>
+        <div class="phterm">Joint venture</div>
+      </div>
+      <ul>
+        <li>Practitioner dashboards and client management</li>
+        <li>Licensed to physical therapists, chiropractors, trainers, and therapists</li>
+        <li>Clinics, gyms, corporate and church wellness programs</li>
+        <li>Referral income from your own practitioner network</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <h2>Why This Order</h2>
+      <ul class="clean">
+        <li><b>A platform with no audience has no users.</b> Phase 0 builds the audience the platform will serve.</li>
+        <li><b>You're already the authority</b> — you simply haven't been branded as one yet. That's the fastest value we can deliver.</li>
+        <li><b>The workbook can sell immediately</b> — print and digital — while the platform is being built.</li>
+        <li><b>Each phase funds and proves the next.</b> Nothing is built on speculation.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>First Steps</h2>
+      <ul class="clean">
+        <li><b>Export everything out of ChatGPT</b> into permanent files — it's your most valuable asset and right now it lives in a chat thread.</li>
+        <li><b>File the trademarks.</b> You have a dozen ™ marks already in use — let's protect them.</li>
+        <li><b>NDA and IP agreement</b> — your work stays 100% yours, in writing.</li>
+        <li><b>A follow-up call</b> to choose the phase and lock terms.</li>
+      </ul>
+      <div class="note"><b>Positioning note:</b> we'll present this as a <b>personalized assessment and rebuild prescription platform</b> — never a "diagnostic tool" — and build it HIPAA-conscious from day one.</div>
+    </div>
+  </div>
+</section>
+
+<div class="close">
+  <div class="wrap">
+    <p>"The goal is not simply to feel better.<br>The goal is to <b>become stronger.</b>"</p>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>Confidential &nbsp;·&nbsp; For Discussion</div>
+    <div>Prepared by <b>Signature Branding &amp; Marketing</b></div>
+  </div>
+</footer>
+
+</body></html>
